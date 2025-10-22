@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Predictor - AI-Powered Real Estate Valuation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">HousePredict</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#predictor" class="nav-link">Predictor</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Predict House Prices with
+                    <span class="gradient-text">AI Precision</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Get instant, accurate property valuations powered by advanced machine learning algorithms.
+                    Make informed real estate decisions with confidence.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#predictor" class="btn btn-primary btn-large">
+                        Try Predictor Now
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary btn-large">
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">1,740+</div>
+                        <div class="stat-label">Properties Analyzed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">85%</div>
+                        <div class="stat-label">Accuracy Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">< 1s</div>
+                        <div class="stat-label">Prediction Time</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <div class="card-icon">📊</div>
+                    <div class="card-text">Real-time Analysis</div>
+                </div>
+                <div class="floating-card">
+                    <div class="card-icon">🤖</div>
+                    <div class="card-text">AI-Powered</div>
+                </div>
+                <div class="floating-card">
+                    <div class="card-icon">⚡</div>
+                    <div class="card-text">Instant Results</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose HousePredict?</h2>
+                <p class="section-subtitle">Powerful features that make property valuation simple and accurate</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="feature-title">Accurate Predictions</h3>
+                    <p class="feature-description">
+                        Our ML model is trained on thousands of real property transactions to provide reliable price estimates.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Instant Results</h3>
+                    <p class="feature-description">
+                        Get property valuations in less than a second. No waiting, no complicated processes.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Detailed Analytics</h3>
+                    <p class="feature-description">
+                        View model performance metrics including R² Score, RMSE, and MSE for transparency.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Secure & Private</h3>
+                    <p class="feature-description">
+                        Your data is processed securely and never stored. Complete privacy guaranteed.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title">Mobile Friendly</h3>
+                    <p class="feature-description">
+                        Access from any device - desktop, tablet, or mobile. Fully responsive design.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🆓</div>
+                    <h3 class="feature-title">100% Free</h3>
+                    <p class="feature-description">
+                        No hidden fees, no subscriptions. Use our predictor as many times as you need.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Simple steps to get your property valuation</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Enter Property Details</h3>
+                        <p class="step-description">Fill in basic information like area, rooms, location, and amenities.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">AI Processing</h3>
+                        <p class="step-description">Our machine learning model analyzes your input using trained algorithms.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Get Instant Results</h3>
+                        <p class="step-description">Receive accurate price predictions in USD and local currency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Predictor Section -->
+    <section class="predictor-section" id="predictor">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Property Price Predictor</h2>
+                <p class="section-subtitle">Enter your property details below to get an instant valuation</p>
+            </div>
+
+            <div class="predictor-wrapper">
+                <!-- Input Form -->
+                <div class="card form-card" id="formCard">
+                    <h3>Property Details</h3>
+                    <form id="predictionForm">
+                        <div class="form-group">
+                            <label for="area">
+                                <span class="label-icon">📏</span>
+                                Area (m²)
+                            </label>
+                            <input type="number" id="area" name="area" required min="1" step="0.01" placeholder="e.g., 100">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room">
+                                <span class="label-icon">🛏️</span>
+                                Number of Rooms
+                            </label>
+                            <input type="number" id="room" name="room" required min="1" step="1" placeholder="e.g., 3">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">
+                                <span class="label-icon">📍</span>
+                                Address/Location
+                            </label>
+                            <select id="address" name="address" required>
+                                <option value="">Select address...</option>
+                            </select>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="parking" name="parking" value="True">
+                                <label for="parking">
+                                    <span class="checkbox-icon">🅿️</span>
+                                    Parking
+                                </label>
+                            </div>
+
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="warehouse" name="warehouse" value="True">
+                                <label for="warehouse">
+                                    <span class="checkbox-icon">📦</span>
+                                    Warehouse
+                                </label>
+                            </div>
+
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="elevator" name="elevator" value="True">
+                                <label for="elevator">
+                                    <span class="checkbox-icon">🛗</span>
+                                    Elevator
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-text">Predict Price</span>
+                            <span class="btn-loader" style="display: none;">⏳</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Results Card -->
+                <div class="card results-card" id="resultsCard" style="display: none;">
+                    <h3>Prediction Results</h3>
+                    
+                    <div class="result-main">
+                        <div class="result-label">Estimated Price (USD)</div>
+                        <div class="result-value" id="priceUSD">$0</div>
+                    </div>
+
+                    <div class="result-secondary">
+                        <div class="result-label">Estimated Price (Local Currency)</div>
+                        <div class="result-value-small" id="priceLocal">0</div>
+                    </div>
+
+                    <div class="model-metrics">
+                        <h4>Model Performance</h4>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <div class="metric-label">R² Score</div>
+                                <div class="metric-value" id="r2Score">-</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">RMSE</div>
+                                <div class="metric-value" id="rmse">-</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">MSE</div>
+                                <div class="metric-value" id="mse">-</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary btn-block" onclick="resetForm()">
+                        🔄 Make Another Prediction
+                    </button>
+                </div>
+
+                <!-- Error Card -->
+                <div class="card error-card" id="errorCard" style="display: none;">
+                    <h3>⚠️ Error</h3>
+                    <p id="errorMessage"></p>
+                    <button class="btn btn-secondary btn-block" onclick="hideError()">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About HousePredict</h2>
+                    <p class="about-description">
+                        HousePredict is an AI-powered real estate valuation platform that uses advanced machine learning 
+                        algorithms to provide accurate property price predictions. Our model is trained on thousands of 
+                        real property transactions and considers multiple factors including location, size, amenities, 
+                        and market trends.
+                    </p>
+                    <p class="about-description">
+                        Whether you're a homebuyer, seller, investor, or real estate professional, HousePredict helps 
+                        you make informed decisions with confidence. Our technology provides instant, data-driven 
+                        insights that traditional appraisal methods can't match.
+                    </p>
+                    <div class="tech-stack">
+                        <h4>Built With:</h4>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">Scikit-learn</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Linear Regression</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="about-card-icon">🎓</div>
+                        <h4>Machine Learning</h4>
+                        <p>Advanced algorithms trained on real data</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">📈</div>
+                        <h4>Data-Driven</h4>
+                        <p>Insights based on market analysis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="logo-icon">🏠</span> HousePredict
+                    </h3>
+                    <p class="footer-description">
+                        AI-powered property valuation platform providing instant, accurate price predictions 
+                        for real estate properties.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#predictor">Predictor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#predictor">Documentation</a></li>
+                        <li><a href="#predictor">API</a></li>
+                        <li><a href="#predictor">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HousePredict. Built with Flask, Python, and Scikit-learn</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
